@@ -1,0 +1,1 @@
+{"accuracy": 99.5, "precision": 98.41, "recall": 99.6, "f1Score": 99.0, "rocAuc": 99.99, "totalSamples": 5000, "positiveSamples": 1244, "negativeSamples": 3756}

@@ -1,0 +1,53 @@
+CREATE TABLE `modelMetrics` (
+	`id` int AUTO_INCREMENT NOT NULL,
+	`accuracy` int NOT NULL,
+	`precision` int NOT NULL,
+	`recall` int NOT NULL,
+	`f1Score` int NOT NULL,
+	`rocAuc` int NOT NULL,
+	`trainingDate` timestamp NOT NULL DEFAULT (now()),
+	`totalSamples` int NOT NULL,
+	`positiveSamples` int NOT NULL,
+	`negativeSamples` int NOT NULL,
+	CONSTRAINT `modelMetrics_id` PRIMARY KEY(`id`)
+);
+--> statement-breakpoint
+CREATE TABLE `predictions` (
+	`id` int AUTO_INCREMENT NOT NULL,
+	`userId` int NOT NULL,
+	`age` int NOT NULL,
+	`gender` int NOT NULL,
+	`educationYears` int NOT NULL,
+	`incomeLevel` int NOT NULL,
+	`smoker` int NOT NULL,
+	`smokingYears` int NOT NULL,
+	`cigarettesPerDay` int NOT NULL,
+	`packYears` int NOT NULL,
+	`passiveSmoking` int NOT NULL,
+	`airPollutionIndex` int NOT NULL,
+	`occupationalExposure` int NOT NULL,
+	`radonExposure` int NOT NULL,
+	`familyHistoryCancer` int NOT NULL,
+	`copd` int NOT NULL,
+	`asthma` int NOT NULL,
+	`previousTb` int NOT NULL,
+	`chronicCough` int NOT NULL,
+	`chestPain` int NOT NULL,
+	`shortnessOfBreath` int NOT NULL,
+	`fatigue` int NOT NULL,
+	`bmi` int NOT NULL,
+	`oxygenSaturation` int NOT NULL,
+	`fev1X10` int NOT NULL,
+	`crpLevel` int NOT NULL,
+	`xrayAbnormal` int NOT NULL,
+	`exerciseHoursPerWeek` int NOT NULL,
+	`dietQuality` int NOT NULL,
+	`alcoholUnitsPerWeek` int NOT NULL,
+	`healthcareAccess` int NOT NULL,
+	`riskPrediction` int NOT NULL,
+	`riskProbability` int NOT NULL,
+	`createdAt` timestamp NOT NULL DEFAULT (now()),
+	CONSTRAINT `predictions_id` PRIMARY KEY(`id`)
+);
+--> statement-breakpoint
+ALTER TABLE `predictions` ADD CONSTRAINT `predictions_userId_users_id_fk` FOREIGN KEY (`userId`) REFERENCES `users`(`id`) ON DELETE no action ON UPDATE no action;

@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1768576143054,
+      "tag": "0000_superb_white_queen",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1768576302035,
+      "tag": "0001_plain_solo",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1769935033638,
+      "tag": "0002_thankful_zeigeist",
+      "breakpoints": true
+    }
+  ]
+}
